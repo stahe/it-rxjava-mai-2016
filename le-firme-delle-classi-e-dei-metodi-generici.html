@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/it-rxjava-mai-2016/firme-di-classi-e-metodi-generici.html">
+        <link rel="canonical" href="https://stahe.github.io/it-rxjava-mai-2016/le-firme-delle-classi-e-dei-metodi-generici.html">
       
       
         <link rel="prev" href="un-esempio-introduttivo.html">
       
       
-        <link rel="next" href="espressioni-lambda-in-java-8.html">
+        <link rel="next" href="le-funzioni-lambda-di-java-8.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>3. Firme di classi e metodi generici - Introduzione a RxJava. Applicazioni in ambienti Swing e Android</title>
+        <title>3. Le firme delle classi e dei metodi generici - Introduzione a RxJava. Applicazioni in ambienti Swing e Android</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#3-firme-di-classi-e-metodi-generici" class="md-skip">
+        <a href="#3-le-firme-delle-classi-e-dei-metodi-generici" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              3. Firme di classi e metodi generici
+              3. Le firme delle classi e dei metodi generici
             
           </span>
         </div>
@@ -366,14 +368,14 @@
         
       
       
-      <a href="firme-di-classi-e-metodi-generici.html" class="md-nav__link md-nav__link--active">
+      <a href="le-firme-delle-classi-e-dei-metodi-generici.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Firme di classi e metodi generici
+    3. Le firme delle classi e dei metodi generici
   
 
     
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="espressioni-lambda-in-java-8.html" class="md-nav__link">
+      <a href="le-funzioni-lambda-di-java-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Espressioni lambda in Java 8
+    4. Le funzioni lambda di Java 8
   
 
     
@@ -421,14 +423,14 @@
   
   
     <li class="md-nav__item">
-      <a href="il-tipo-streamt-in-java-8.html" class="md-nav__link">
+      <a href="il-tipo-streamt-di-java-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Il tipo Stream<T> in Java 8
+    5. Il tipo Stream<T> di Java 8
   
 
     
@@ -509,7 +511,7 @@
   <span class="md-ellipsis">
     
   
-    8. RxJava nell'ambiente Swing
+    8. RxJava nell’ambiente Swing
   
 
     
@@ -593,11 +595,11 @@
 
 
 
-<p><a id="refheading2073011760159442"></a></p>
-<h1 id="3-firme-di-classi-e-metodi-generici">3. <span style="color: #365f91">Firme di classi e metodi generici</span></h1>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000E0000000A22E7E1A87.png" width="157" height="113" style="display:inline-block; margin:4px;width:4.15cm;height:3cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E0000000A22E7E1A87.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p><span id="refheading2073011760159442" name="refheading2073011760159442" class="odt-bookmark-anchor"></span></p>
+<h1 id="3-le-firme-delle-classi-e-dei-metodi-generici">3. <span style="color: #365f91">Le firme delle classi e dei metodi generici</span></h1>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000E0000000A22E7E1A87.png" width="157" height="113" style="display:inline-block; margin:4px;width:4.15cm;height:3cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E0000000A22E7E1A87.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
-<p>La libreria RxJava dispone di molti metodi che accettano come parametri istanze di interfacce generiche. A volte, le loro firme sono complesse. Ecco alcuni esempi:</p>
+<p>La libreria RxJava dispone di numerosi metodi che accettano come parametri istanze di interfacce generiche. A volte, la firma di queste ultime è complessa. Ecco alcuni esempi:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">public final &lt;R&gt; Observable&lt;R&gt; <span style="font-weight:bold">map</span>(Func1&lt;? super T,? extends R&gt; func)</span></span>
 </code></pre></div>
@@ -606,18 +608,18 @@
 <span class="odt-code-line"><span class="odt-code-line-content">public final &lt;R&gt; Observable&lt;R&gt; <span style="font-weight:bold">flatMap</span>(Func1&lt;? super T,? extends Observable&lt;? extends R&gt;&gt; func)</span></span>
 </code></pre></div>
 
-<p>Questi due metodi utilizzano due tipi generici, T e R. Ma cosa significa la definizione del parametro del metodo <strong>map</strong>, ad esempio:  <em>Func1&lt;? super T,? extends R&gt; func</em> ?</p>
-<p>Informazioni sui generici sono disponibili all&#x27;URL [<a href="https://docs.oracle.com/javase/tutorial/java/generics/"><u><span style="color: #0563c1">https://docs.oracle.com/javase/tutorial/java/generics/</span></u></a>]. Alcune delle informazioni riportate di seguito provengono da questo URL. I generici sono stati introdotti nella versione 1.5 di Java.</p>
-<p>Immaginiamo un servizio web che fornisce informazioni di vario tipo. Il servizio web potrebbe talvolta non riuscire a fornire queste informazioni e deve quindi segnalare un errore al proprio client. Possiamo quindi standardizzare la risposta del servizio web nella forma seguente:</p>
+<p>Questi due metodi utilizzano due tipi generici T e R. Ma cosa significa, ad esempio, la definizione del parametro del metodo <strong>map</strong>:  <em>Func1&lt;? super T,? extends R&gt; func</em> ?</p>
+<p>Le informazioni sui generici sono disponibili su URL [https://docs.oracle.com/javase/tutorial/java/generics/]. Alcune delle informazioni riportate di seguito provengono da URL. I generici sono stati introdotti con la versione 1.5 di Java.</p>
+<p>Immaginiamo un servizio web che fornisce informazioni di vario tipo. Il servizio web può talvolta non riuscire a fornire tali informazioni e deve quindi segnalare un errore al proprio cliente. È quindi possibile standardizzare la risposta del servizio web nella forma seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Response&lt;</span><span style="font-weight:bold;color:#000000">T</span><span style="color:#000000">&gt; {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ----------------- properties</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// operation status</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ----------------- proprietà</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// stato dell&#x27;operazione</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> </span><span style="color:#0000c0">status</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// any error messages</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// eventuali messaggi di errore</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> List&lt;String&gt; </span><span style="color:#0000c0">messages</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// the body of the reply</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// il corpo della risposta</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> T </span><span style="color:#0000c0">body</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
@@ -626,15 +628,15 @@
 <ul>
   <li>riga 1: la classe [Response] è parametrizzata dal tipo T;
   </li>
-  <li>riga 9: il tipo T è il tipo del corpo della risposta, che è ciò che il client si aspetta effettivamente;
+  <li>riga 9: il tipo T è il tipo del corpo della risposta, ovvero ciò che il cliente si aspetta effettivamente;
   </li>
-  <li>riga 5: un codice di errore, 0 se non c&#x27;è alcun errore;
+  <li>riga 5: un codice di errore, 0 se non c&#x27;è errore;
   </li>
-  <li>riga 7: messaggi che spiegano l&#x27;errore, <i>null </i>se non c&#x27;è alcun errore;
+  <li>riga 7: messaggi che spiegano l’errore, <i>null </i>se non c’è errore;
   </li>
 </ul>
 
-<p>Sul lato client, possiamo quindi scrivere:</p>
+<p>Dal lato client, si potrà quindi scrivere:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">Response&lt;<span style="font-weight:bold">Product</span>&gt; product=getDataFromWebService(...) ;</span></span>
 </code></pre></div>
@@ -644,123 +646,123 @@
 <span class="odt-code-line"><span class="odt-code-line-content">Response&lt;<span style="font-weight:bold">List&lt;Product&gt;</span>&gt;=getDataFromWebService(...) ;</span></span>
 </code></pre></div>
 
-<p>Il tipo formale T viene sostituito da un tipo effettivo, in questo caso [Product] o [List&lt;Product&gt;]. La classe generica [Response&lt;T&gt;] è utile in questo contesto perché ci permette di lavorare con una risposta standard.</p>
-<p>Per creare un tipo [Response] utilizzando l&#x27;operatore <strong>new</strong>, scriviamo:</p>
+<p>Il tipo formale T viene sostituito da un tipo effettivo, in questo caso [Product] o [List&lt;Product&gt;]. La classe generica [Response&lt;T&gt;] risulta qui utile in quanto consente di lavorare con una risposta standard.</p>
+<p>Per creare un tipo [Response] con l&#x27;operatore <strong>new</strong>, si scriverà:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">Response&lt;<span style="font-weight:bold">List&lt;Product&gt;</span>&gt; response=<span style="font-weight:bold">new</span> Response&lt;<span style="font-weight:bold">List&lt;Product&gt;</span>&gt; (...) ;</span></span>
 </code></pre></div>
 
-<p>A partire dalla versione 1.8 di Java, l&#x27;istruzione precedente può essere scritta in modo più semplice:</p>
+<p>A partire dalla versione 1.8 di Java, l’istruzione precedente può essere scritta in modo più semplice:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">Response&lt;<span style="font-weight:bold">List&lt;Product&gt;</span>&gt; response=new Response<span style="font-weight:bold">&lt;&gt;</span> (...) ;</span></span>
 </code></pre></div>
 
-<p>Non è più necessario specificare il tipo effettivo dei parametri generici sul lato destro del segno di uguale: verrà invece utilizzato il tipo formale specificato sul lato sinistro del segno di uguale. Questo processo è chiamato <strong>inferenza di tipo</strong>: il compilatore è in grado di determinare autonomamente il tipo effettivo dei parametri generici in base al contesto. Questa funzionalità è ampiamente utilizzata nelle funzioni lambda, dove il tipo effettivo dei parametri generici di un metodo viene spesso omesso.</p>
-<p>Ora, sul lato client, il metodo [getDataFromWebService] potrebbe avere la seguente firma:</p>
+<p>Non è più necessario specificare, a destra del segno =, il tipo effettivo dei parametri generici: verrà utilizzato il tipo formale specificato a sinistra del segno =. Questo processo è noto come <strong>inferenza di tipo</strong>: il compilatore è in grado di individuare autonomamente il tipo effettivo dei parametri generici in base al contesto. Questa caratteristica è ampiamente utilizzata nelle funzioni lambda, dove il tipo effettivo dei parametri generici di un metodo viene spesso omesso.</p>
+<p>Ora, dal lato client, il metodo [getDataFromWebService] potrebbe avere la seguente firma:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">&lt;T1,T2&gt;</span> Response&lt;<span style="font-weight:bold">T1</span>&gt;  getDataFromWebService(String urlWebService, String httpMethod, <span style="font-weight:bold">T2</span> post)</span></span>
 </code></pre></div>
 
-<p>Qui abbiamo un metodo generico parametrizzato da due tipi, T1 e T2:</p>
+<p>Si tratta di un metodo generico parametrizzato da due tipi, T1 e T2:</p>
 <ul>
-  <li>T1 è il tipo del corpo della risposta prevista;
+  <li>T1 è il tipo del corpo della risposta attesa;
   </li>
   <li>T2 è il tipo del valore inviato per un&#x27;operazione POST, <i>null </i>per un&#x27;operazione GET;
   </li>
   <li>urlWebService: è l&#x27;URL del servizio web;
   </li>
-  <li>httpMethod: è il metodo HTTP GET o POST da utilizzare quando si interroga questo URL;
+  <li>httpMethod: è il metodo HTTP, GET o POST da utilizzare per interrogare questo URL;
   </li>
 </ul>
 
-<p>Sul lato client, potremmo avere la seguente chiamata:</p>
+<p>Dal lato client, si potrà avere la seguente chiamata:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">Long</span> id=... ;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">Response&lt;<span style="font-weight:bold">Product</span>&gt; product=this.&lt;<span style="font-weight:bold">Product</span>,<span style="font-weight:bold">Long</span>&gt;getDataFromWebService(&#x27;http://localhost:8080/rest/product&#x27;,&#x27;POST&#x27;,id) ;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">Response&lt;Product&gt; product=this.&lt;Product,Long&gt;getDataFromWebService(&#x27;http://localhost:8080/rest/product&#x27;,&#x27;POST&#x27;,id) ;</span></span>
 </code></pre></div>
 
-<p>In questo caso, avremo <em>T1=Product</em> e <em>T2=Long</em>.</p>
-<p>Con Java 8, possiamo avvalerci dell&#x27;inferenza dei tipi e scrivere in modo più semplice:</p>
+<p>In questo caso si avrà <em>T1=Product</em> e <em>T2=Long</em>.</p>
+<p>Con Java 8 è possibile utilizzare l&#x27;inferenza di tipo e si scriverà in modo più semplice:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">Long</span> id=... ;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">Response&lt;<span style="font-weight:bold">Product</span>&gt; product=getDataFromWebService(&#x27;http://localhost:8080/rest/product&#x27;,&#x27;POST&#x27;,id) ;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">Response&lt;Product&gt; product=getDataFromWebService(&#x27;http://localhost:8080/rest/product&#x27;,&#x27;POST&#x27;,id) ;</span></span>
 </code></pre></div>
 
-<p>Ecco un&#x27;altra possibile chiamata:</p>
+<p>Ecco un’altra possibile chiamata:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">Long[]</span> ids=... ;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">Response&lt;<span style="font-weight:bold">List&lt;Product&gt;</span>&gt; product=getDataFromWebService(&#x27;http://localhost:8080/rest/products&#x27;,&#x27;POST&#x27;,ids) ;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">Response&lt;List&lt;Product&gt;&gt; product=getDataFromWebService(&#x27;http://localhost:8080/rest/products&#x27;,&#x27;POST&#x27;,ids) ;</span></span>
 </code></pre></div>
 
-<p>In questo caso, avremo <em>T1=List&lt;Product&gt;</em> e <em>T2=Long[]</em>.</p>
-<p>La classe o il metodo generico può imporre vincoli ai propri parametri generici. Rivediamo la definizione del metodo [map] in RxJava:</p>
+<p>In questo caso avremo <em>T1=List&lt;Product&gt;</em> e <em>T2=Long[]</em>.</p>
+<p>La classe o il metodo generico possono imporre vincoli sui propri parametri generici. Torniamo alla definizione del metodo [map] di RxJava:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">public final &lt;<span style="font-weight:bold">R</span>&gt; Observable&lt;<span style="font-weight:bold">R</span>&gt; <span style="font-weight:bold">map</span>(Func1&lt;? super T,? extends <span style="font-weight:bold">R</span>&gt; func)</span></span>
 </code></pre></div>
 
-<p>Il metodo accetta due tipi di parametri, T e R. Il tipo [Func1] è un&#x27;interfaccia generica:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000027D000001854D86DED3.png" width="445" height="272" style="display:inline-block; margin:4px;width:11.786cm;height:7.197cm;" class="odt-zoomable" data-zoom-src="images/100000000000027D000001854D86DED3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p>Il metodo accetta due tipi di parametri, T e R. Il tipo [Func1] è un’interfaccia generica:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000027D000001854D86DED3.png" width="445" height="272" style="display:inline-block; margin:4px;width:11.786cm;height:7.197cm;" class="odt-zoomable" data-zoom-src="images/100000000000027D000001854D86DED3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
-<p><em>Func1</em> definisce un&#x27;interfaccia funzionale, ovvero un&#x27;interfaccia con un unico metodo. Le interfacce funzionali costituiscono la base delle espressioni lambda di Java 8. In questo caso, il metodo dell&#x27;interfaccia è definito come:</p>
+<p><em>Func1</em> definisce un&#x27;interfaccia funzionale, ovvero un&#x27;interfaccia con un unico metodo. Le interfacce funzionali sono alla base delle funzioni lambda di Java 8. In questo caso, il metodo dell&#x27;interfaccia è definito come:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>R call(T t)
 </code></pre></div>
-<p>Quindi <strong>T</strong> è il tipo del parametro passato a [call] e <strong>R è</strong> il tipo del risultato ottenuto. Torniamo alla definizione del metodo [map]:</p>
+<p>Quindi <strong>T</strong> è il tipo del parametro passato a [call] e <strong>R</strong> il tipo del risultato ottenuto. Torniamo alla definizione del metodo [map]:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">public final &lt;R&gt; Observable&lt;R&gt; <span style="font-weight:bold">map</span>(Func1&lt;? super T,? extends R&gt; func)</span></span>
 </code></pre></div>
 
 <ul>
-  <li>il metodo [map] si aspetta un singolo parametro di tipo [Func1&lt;? super T,? extends R&gt;] e restituisce un tipo [Observable&lt;R&gt;];
+  <li>il metodo [map] accetta un unico parametro di tipo [Func1&lt;? super T,? extends R&gt;] e restituisce un tipo [Observable&lt;R&gt;];
   </li>
-  <li><b>? super T</b>: il parametro passato al metodo [Func1.call] deve essere di tipo T o <b>un supertipo </b>di T;
+  <li><b>? super T</b>: il parametro passato al metodo [Func1.call] deve essere di tipo T o <b>un tipo derivato </b>da T;
   </li>
-  <li><b>? extends R</b>: il tipo del risultato restituito dal metodo [call] deve essere di tipo R o <b>un sottotipo </b>se R è una classe, oppure <b>implementare </b>R se R è un&#x27;interfaccia;
+  <li><b>? extends R</b>: il tipo del risultato restituito dal metodo [call] deve essere di tipo R o <b>derivato </b>da R se R è una classe, oppure <b>deve implementare </b>R se R è un&#x27;interfaccia;
   </li>
 </ul>
 
-<p>Per comprendere meglio i due vincoli sopra indicati, esaminiamo alcuni esempi tratti dal riferimento [<a href="https://docs.oracle.com/javase/tutorial/java/generics/bounded.html"><u><span style="color: #0563c1">https://docs.oracle.com/javase/tutorial/java/generics/bounded.html</span></u></a>]:</p>
+<p>Per comprendere meglio i due vincoli precedenti, prendiamo alcuni esempi tratti dal riferimento [https://docs.oracle.com/javase/tutorial/java/generics/bounded.html]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> tests;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Box&lt;T&gt; {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> T </span><span style="color:#0000c0">t</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> set(T </span><span style="color:#6a3e3e">t</span><span style="color:#000000">) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.</span><span style="color:#0000c0">t</span><span style="color:#000000"> = </span><span style="color:#6a3e3e">t</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> T get() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="color:#0000c0">t</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> &lt;U </span><span style="font-weight:bold;color:#7f0055">extends</span><span style="color:#000000"> Number&gt; </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> inspect(U </span><span style="color:#6a3e3e">u</span><span style="color:#000000">) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#2a00ff">&quot;T: &quot;</span><span style="color:#000000"> + </span><span style="color:#0000c0">t</span><span style="color:#000000">.getClass().getName());</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#2a00ff">&quot;U: &quot;</span><span style="color:#000000"> + </span><span style="color:#6a3e3e">u</span><span style="color:#000000">.getClass().getName());</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] </span><span style="color:#6a3e3e">args</span><span style="color:#000000">) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        Box&lt;Integer&gt; </span><span style="color:#6a3e3e">integerBox</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Box&lt;&gt;();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#6a3e3e">integerBox</span><span style="color:#000000">.set(</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Integer(10));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#6a3e3e">integerBox</span><span style="color:#000000">.inspect(</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Long(20));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#6a3e3e">integerBox</span><span style="color:#000000">.inspect(</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Double(-1.78));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">//integerBox.inspect(&quot;some text&quot;); // error: this is still String!</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">//integerBox.inspect(&quot;some text&quot;); // errore: questo è ancora uno String!</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>riga 3: la classe [Box] è parametrizzata dal tipo T, che è il tipo del campo alla riga 5;
+  <li>riga 3: la classe [Box] è parametrizzata dal tipo T, che è il tipo del campo della riga 5;
   </li>
-  <li>riga 15: il metodo [inspect] accetta un parametro di tipo U. Un metodo può anche avere parametri generici. In tal caso viene dichiarato come segue:
+  <li>riga 15: il metodo [inspect] accetta un parametro di tipo U. Anche un metodo può avere parametri generici. In tal caso, viene dichiarato come segue:
   </li>
 </ul>
 
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>&lt;T1, T2, ..., Tn&gt; TResult méthode(paramètres ...)
 </code></pre></div>
-<p>Qui, U è dichiarato come tipo generico del metodo utilizzando &lt;U&gt; ma con un vincolo &lt;U extends Number&gt;, ovvero U deve estendere la classe [Number]. A causa di questo vincolo, il compilatore segnala un errore alla riga 25;</p>
+<p>Qui, U è dichiarato come tipo generico del metodo tramite &lt;U&gt;, ma con un vincolo &lt;U extends Number&gt;, ovvero U deve estendere la classe [Number]. A causa di questo vincolo, il compilatore segnala un errore alla riga 25;</p>
 <ul>
-  <li>righe 23–24: chiamate al metodo [inspect] con tipi derivati da [Number];
+  <li>righe 23-24: chiamate al metodo [inspect] con tipi derivati da [Number];
   </li>
 </ul>
 
@@ -770,10 +772,10 @@
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>T: java.lang.Integer
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>U: java.lang.Double
 </code></pre></div>
-<p><strong>Nota</strong>: per eseguire la classe in IntelliJ, segui questi passaggi [1, 2]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000209000001EAEA780CA8.png" width="327" height="307" style="display:inline-block; margin:4px;width:8.641cm;height:8.126cm;" class="odt-zoomable" data-zoom-src="images/1000000000000209000001EAEA780CA8.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p><strong>Nota</strong>: per eseguire la classe in IntelliJ, procedere come segue [1, 2]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000209000001EAEA780CA8.png" width="327" height="307" style="display:inline-block; margin:4px;width:8.641cm;height:8.126cm;" class="odt-zoomable" data-zoom-src="images/1000000000000209000001EAEA780CA8.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
-<p>Ora, considera il seguente esempio:</p>
+<p>Ora consideriamo il seguente esempio:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> addNumbers(List&lt;? </span><span style="font-weight:bold;color:#7f0055">super</span><span style="color:#000000"> Integer&gt; </span><span style="color:#6a3e3e">list</span><span style="color:#000000">) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">for</span><span style="color:#000000"> (</span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> </span><span style="color:#6a3e3e">i</span><span style="color:#000000"> = 1; </span><span style="color:#6a3e3e">i</span><span style="color:#000000"> &lt;= 3; </span><span style="color:#6a3e3e">i</span><span style="color:#000000">++) {</span></span></span>
@@ -782,22 +784,22 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Il metodo [<span style="color: #000000">addNumbers</span>] accetta come parametro una List&lt;T&gt;, dove T è una superclasse della classe [Integer]. A causa di questa restrizione, è possibile aggiungere alla lista i <em>numeri interi</em> da 1 a 3 (righe 2–4) e il metodo potrebbe essere chiamato come segue:</p>
+<p>Il metodo [addNumbers] accetta come parametro un tipo List&lt;T&gt;, dove T è una classe padre della classe [Integer]. A causa di questa restrizione, i numeri interi da 1 a 3 (<em>int)</em> possono essere aggiunti alla lista (righe 2-4) e il metodo potrebbe essere chiamato nel modo seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    List&lt;Number&gt; </span><span style="color:#6a3e3e">numbers</span><span style="color:#000000">=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ArrayList&lt;&gt;();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ajout double Number &lt;-- Double</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// aggiunta di un numero di tipo Double &lt;-- Double</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">numbers</span><span style="color:#000000">.add(7.8);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ajout Long Number &lt;-- Long</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// aggiunta di un numero di tipo Long &lt;-- Long</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">numbers</span><span style="color:#000000">.add(1L);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ajout List&lt;Number&gt; Number &lt;-- Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// aggiunta di un numero a una Lista&lt;Numero&gt; &lt;-- Integer</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-style:italic;color:#000000">addNumbers</span><span style="color:#000000">(</span><span style="color:#6a3e3e">numbers</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// affichagede List&lt;Number&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// visualizzazione di List&lt;Number&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">for</span><span style="color:#000000">(Number </span><span style="color:#6a3e3e">number</span><span style="color:#000000"> : </span><span style="color:#6a3e3e">numbers</span><span style="color:#000000">){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#6a3e3e">number</span><span style="color:#000000">.getClass().getName());</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Questo produce il seguente risultato:</p>
+<p>Si ottiene quindi il seguente risultato:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
 <span class="normal"><a href="#__codelineno-3-2">2</a></span>
 <span class="normal"><a href="#__codelineno-3-3">3</a></span>
@@ -808,10 +810,10 @@
 <a id="__codelineno-3-4" name="__codelineno-3-4"></a>java.lang.Integer
 <a id="__codelineno-3-5" name="__codelineno-3-5"></a>java.lang.Integer
 </code></pre></div></td></tr></table></div>
-<p>Per estendere la classe Box&lt;T&gt;, scriveremmo:</p>
+<p>Per estendere la classe Box&lt;T&gt;, si scriverà:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> OtherBox&lt;T&gt; </span><span style="font-weight:bold;color:#7f0055">extends</span><span style="color:#000000"> Box&lt;T&gt; {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
@@ -824,22 +826,22 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Un&#x27;interfaccia può anche utilizzare parametri generici:</p>
+<p>Anche un&#x27;interfaccia può utilizzare parametri generici:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">interface</span><span style="color:#000000"> I&lt;T&gt; {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> doSomethingWith(T </span><span style="color:#6a3e3e">t</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Per implementarla, utilizzare la seguente sintassi:</p>
+<p>Per implementarla, si utilizza la seguente sintassi:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> A&lt;T&gt; </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> I&lt;T&gt; {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#646464">@Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> doSomethingWith(T </span><span style="color:#6a3e3e">t</span><span style="color:#000000">) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.printf(</span><span style="color:#2a00ff">&quot;%s%n&quot;</span><span style="color:#000000">, </span><span style="color:#6a3e3e">t</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 

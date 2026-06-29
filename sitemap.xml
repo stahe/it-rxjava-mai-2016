@@ -2,46 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/index.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/appendici.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/it-rxjava-mai-2016/espressioni-lambda-in-java-8.html</loc>
-         <lastmod>2026-05-12</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/it-rxjava-mai-2016/firme-di-classi-e-metodi-generici.html</loc>
-         <lastmod>2026-05-12</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/it-rxjava-mai-2016/il-tipo-streamt-in-java-8.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <loc>https://stahe.github.io/it-rxjava-mai-2016/il-tipo-streamt-di-java-8.html</loc>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/introduzione.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/la-libreria-rxjava.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/it-rxjava-mai-2016/le-firme-delle-classi-e-dei-metodi-generici.html</loc>
+         <lastmod>2026-06-29</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/it-rxjava-mai-2016/le-funzioni-lambda-di-java-8.html</loc>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/le-interfacce-funzionali-della-libreria-rxjava.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/rxjava-nellambiente-android.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/rxjava-nellambiente-swing.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-rxjava-mai-2016/un-esempio-introduttivo.html</loc>
-         <lastmod>2026-05-12</lastmod>
+         <lastmod>2026-06-29</lastmod>
     </url>
 </urlset>
